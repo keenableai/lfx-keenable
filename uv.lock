@@ -1546,7 +1546,7 @@ wheels = [
 
 [[package]]
 name = "lfx-keenable"
-version = "0.1.2"
+version = "0.2.0"
 source = { editable = "." }
 dependencies = [
     { name = "httpx", marker = "python_full_version >= '3.11.5'" },
